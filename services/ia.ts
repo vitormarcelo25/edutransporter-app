@@ -7,8 +7,10 @@
  */
 
 export const IA_API_URL = (
-  process.env.EXPO_PUBLIC_IA_URL || 'http://127.0.0.1:8000'
-).replace(/\/+$/, '');
+  process.env.EXPO_PUBLIC_IA_URL || 'https://testimonials-officers-telecom-levels.trycloudflare.com'
+)
+  .replace(/\/perguntar\/?$/i, '')
+  .replace(/\/+$/, '');
 
 export interface IaStatusResponse {
   online: boolean;
